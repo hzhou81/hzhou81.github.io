@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hzhou81.github.io/sitemap.xml
+Sitemap: https://app.miraclesoft.store/sitemap.xml
